@@ -1,0 +1,35 @@
+# render.yaml — FraudShield AI Backend (Render.com)
+# Docs: https://render.com/docs/render-yaml-spec
+
+services:
+  - type: web
+    name: fraudshield-ai-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn main:app --host 0.0.0.0 --port $PORT"
+    plan: free
+
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.0"
+      - key: APP_ENV
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: API_VERSION
+        value: "2.0.0"
+      # Set these in the Render dashboard (do NOT commit secrets):
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: JWT_ALGORITHM
+        value: HS256
+      - key: JWT_EXPIRE_HOURS
+        value: "24"
+      # Set to your Vercel frontend URL after deploy:
+      - key: CORS_ORIGINS
+        sync: false
+
+    healthCheckPath: /health

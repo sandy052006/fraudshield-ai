@@ -1,0 +1,93 @@
+{
+  "trained_at": "2026-08-22T18:12:05.004332+00:00",
+  "model_type": "RandomForestClassifier",
+  "n_estimators": 150,
+  "train_samples": 8000,
+  "test_samples": 2000,
+  "feature_count": 23,
+  "feature_names": [
+    "log_amount",
+    "hour_sin",
+    "hour_cos",
+    "country_risk",
+    "cat_Grocery",
+    "cat_Restaurant",
+    "cat_Gas_Station",
+    "cat_Online_Retail",
+    "cat_Electronics",
+    "cat_Travel",
+    "cat_Hotel",
+    "cat_Healthcare",
+    "cat_Entertainment",
+    "cat_Utilities",
+    "cat_ATM_Withdrawal",
+    "cat_Clothing",
+    "cat_Jewelry",
+    "cat_Crypto_Exchange",
+    "cat_Wire_Transfer",
+    "brand_VISA",
+    "brand_MC",
+    "brand_AMEX",
+    "brand_DISC"
+  ],
+  "metrics": {
+    "accuracy": 0.8055,
+    "precision": 0.1938,
+    "recall": 0.609,
+    "f1_score": 0.294,
+    "roc_auc": 0.7786
+  },
+  "confusion_matrix": [
+    [
+      1530,
+      337
+    ],
+    [
+      52,
+      81
+    ]
+  ],
+  "top_features": [
+    {
+      "name": "log_amount",
+      "importance": 0.1827
+    },
+    {
+      "name": "cat_Crypto_Exchange",
+      "importance": 0.1735
+    },
+    {
+      "name": "hour_sin",
+      "importance": 0.0861
+    },
+    {
+      "name": "hour_cos",
+      "importance": 0.0841
+    },
+    {
+      "name": "cat_Wire_Transfer",
+      "importance": 0.0669
+    },
+    {
+      "name": "cat_ATM_Withdrawal",
+      "importance": 0.0477
+    },
+    {
+      "name": "country_risk",
+      "importance": 0.0466
+    },
+    {
+      "name": "cat_Restaurant",
+      "importance": 0.0465
+    },
+    {
+      "name": "cat_Utilities",
+      "importance": 0.0463
+    },
+    {
+      "name": "cat_Healthcare",
+      "importance": 0.0377
+    }
+  ],
+  "fraud_threshold": 0.4
+}

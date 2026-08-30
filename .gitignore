@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+*.pyo
+
+# Environment — never commit secrets
+.env
+*.env.local
+*.env.production
+*.env.development.local
+*.env.test.local
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+
+# ML models — keep trained model in repo for deployment
+# backend/ml/model.joblib is intentionally committed (4.5 MB)
+*.faiss
+*.chroma/
+
+# SQLite database — ephemeral, rebuilt on deploy
+backend/data/*.db
+backend/db/*.db
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
